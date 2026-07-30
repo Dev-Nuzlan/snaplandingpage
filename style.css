@@ -1,0 +1,105 @@
+body{
+    margin: 0;
+    background-color: hsl(0, 0%, 98%);
+    color: hsl(0, 0%, 41%);
+    font-family: "Epilogue", sans-serif;
+    
+}
+.generalBox{
+    height: 100vh;
+
+}
+.header{
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px;
+}
+
+.logoNav{
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+}
+
+ .logoNav .snap{
+        padding-right: 30px;
+    }
+
+
+    .logoNav .navs{
+        /* background: white; */
+        display: flex;
+    }
+
+    .logoNav nav{
+        margin: 0 20px;
+    }
+    
+
+.loginButton{
+    /* background-color: purple; */
+    display: flex;
+    align-items: center;
+    padding: 10px 10px;
+
+    nav{
+        margin: 0 30px;
+    }
+    button{
+        width: 95px;
+        height: 40px;
+        border-radius: 10px;
+        border: 2px solid hsl(0, 0%, 41%);
+        color: hsl(0, 0%, 41%);
+        background-color: hsl(0, 0%, 98%);
+    }
+}
+
+.mainSection{
+    display: flex;
+    justify-content: space-between;
+    padding: 70px 120px;
+}
+    
+   .mainSection .mainText{
+    width: 50%;
+        h1{
+            color:hsl(0, 0%, 8%);
+            font-size: 80px;
+            font-weight: 700;
+        }
+        p{
+            font-size: 18px;
+            font-weight: 400px;
+        }
+        button{
+            margin-top: 30px;
+            width: 150px;
+            height: 50px;
+            background-color: hsl(0, 0%, 8%);
+            color: hsl(0, 0%, 98%);
+            border-radius: 12px;
+            border: none;
+        }
+
+        .logoImg{
+        width: 50%;
+        height: 4%;
+        display: flex;
+        justify-content: space-between;
+        margin-top: 130px;
+    }
+    }
+    
+    .hero{
+        width: 50%;
+        display: flex;
+        justify-content: center;
+    }
+    .hero img{
+        width: 420px;
+        height: auto;
+    }
+
+
